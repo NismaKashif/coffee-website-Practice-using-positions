@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- for picking logo inside my coffee website i am using cdn and it is invisible part of websie -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+    <style>
+        /* this is universal selector these thing effect my whole page */
+        *{margin: 0;
+        padding: 0;
+        font-family: "Special Elite", system-ui;
+        font-weight: 400;
+        font-style: normal;
+        color:#303030;
+    }
+    /* this is a big container inside header whic just controlling topbar*/
+        .container{
+            background-color: white;
+            display:flex;
+            justify-content: space-between;
+            margin:0px 40px 0px 40px;
+            align-items:center;
+            box-sizing: border-box;
+            margin:20px 50px 20px  50px;
+            height:80px;}
+    /* order-icons is a one div in which there are two icon i adjust */
+        .order-icons{
+            display:flex;
+            gap:25px;}
+
+    /* second container i created for menu */
+            header .second-container nav ul{display:flex;
+            justify-content: center;
+            align-items: center;
+            gap:20px;
+            margin-bottom:30px;
+            }
+    /* remove bullet points */
+            .second-container nav ul li{list-style: none;
+            }
+    /* remove underline and givecolor to the menu */
+            .second-container nav ul li a{text-decoration: none;
+            color:#303030;}
+    
+
+/* Now this is very important and main part of this website */
+        .video-background {
+        position: absolute;
+        height: 100vh;
+        width: 100%;
+}
+
+ .video-background video {
+    position: absolute;
+    /* for all side 0 we can use shortly inset 0 */
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    /* for full video accoding to screen */
+    object-fit: cover;
+    /* bottom layer */
+    z-index: 0;
+}
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* for video we use this type of linear gradient not directly like image */
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.7)
+    );
+    z-index: 1;
+}
+
+.text-over-video {
+    position: absolute;
+    z-index: 2;
+}
+
+/* Text over video */
+.text-over-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align:center;
+    color: white;
+}
+
+.text-over-video h2 {
+    font-size: 49px;
+    color: white;
+}
+
+.button-also-over-video {
+    margin-top: 30px;
+    margin-left:50px;
+}
+
+button {
+    background: transparent;
+    padding: 13px 50px;
+    border-radius: 3px;
+    font-size:16px;
+    border: 2px solid white;
+    color: rgb(255, 255, 255);
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: white;
+    color:black;
+}
+
+.coffee-beans-form{
+background-color:#F5F4F0;
+width:100%;
+height: -30px;}
+h3{
+color:rgb(0, 0, 0);
+font-size: 50px;
+position: absolute;
+top:800px;
+margin-left:30px;}
+
+    </style>
+</head>
+<body>
+    <!-- here i am using header sementic tag to create a header -->
+    <header>
+        <div class="container">
+            <!-- search-logo -->
+            <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <!-- website-logo -->
+            <div class="logo"><img src="third culture coffee-Picsart-BackgroundRemover.png" alt="third-culture-coffee-website-logo"> </div>
+            <!-- order icons -->
+            <div class="order-icons"><i class="fa-regular fa-user"></i><i class="fa-solid fa-cart-flatbed"></i></div>
+            </div>
+            <!-- menu navigation bar -->
+            <div class="second-container">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a> </li>
+                    <li><a href="#">Shop</a> </li>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Van Bookings</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </nav>
+            </div>
+    </header>
+    <main>
+        <!-- Main div of video -->
+        <div class="video-background">
+        <!-- This is my video semantic tag and inside this autoplay loop is actually playing my video not css or other -->
+        <video autoplay loop muted>
+        <!-- source of video -->
+            <source src="vecteezy_brewed-coffee-in-a-geyser-coffee-maker-is-poured-into-a_54522791.mov">
+        </video>
+
+        <!-- text over video and buttons big div -->
+        <div class="text-over-video">
+        <h2>Third Culture Coffee Freshly Roasted Coffee & Cold Brew</h2>
+        <div class="button-also-over-video">
+            <button>Shop Now</button>
+            <button>Find Us</button>
+        </div>
+        </div>
+
+        <!-- for blur or for linear-gradient -->
+            <div class="video-overlay"></div>
+        <!-- closing text div -->
+        </div>
+        <!-- video-background-div-closing-tag it was big video container with text, and button also -->
+    </main>
+     <section class="coffee-beans-form">
+        <h3>Coffee Beans</h3>
+         </section>
+</body>
+</html>
